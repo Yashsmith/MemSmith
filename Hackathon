@@ -1,0 +1,39 @@
+You are a senior AI engineer. Combine the two provided codebases, RepoKnow and rag-hub-mcp, into one simple, fully open-source AI knowledge assistant.
+
+Goal
+
+Build a lightweight, Perplexity-like assistant for internal engineering knowledge.
+
+Core functionality
+
+1. GitLab: Search repositories, source code, symbols, dependencies, issues and documentation using RepoKnow.
+2. Knowledge Base: Upload and search PDFs, DOCX, Markdown and text documents using rag-hub-mcp.
+3. Unified Chat: One AI chat interface that searches both sources, combines information and provides clickable citations, file paths and line numbers.
+
+Instructions
+
+- Inspect both codebases before changing anything.
+- Reuse existing functionality. Do not unnecessarily rewrite code.
+- Combine them into one application with one frontend and one backend.
+- Keep the architecture minimal and modular.
+- Use the existing MCP capabilities wherever appropriate.
+- Provide streaming responses and source citations.
+- Preserve existing licenses and attribution.
+- Avoid unnecessary dependencies, services, databases and abstractions.
+
+Strict constraints
+
+- NO Docker.
+- NO Kubernetes.
+- NO microservices.
+- NO unnecessary infrastructure.
+- NO overengineered agent frameworks.
+- Run everything locally using straightforward commands.
+
+Execution
+
+Work directly inside the two provided folders. Implement the integration, make both knowledge sources accessible through one assistant, run the application, test the complete workflow and fix errors.
+
+Do not stop at planning or explaining. Deliver a working, clean and maintainable project.
+
+Build the simplest solution that achieves the goal.
