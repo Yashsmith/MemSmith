@@ -1,0 +1,30 @@
+       DOCUMENT SOURCES
+               |
+               v
+       UNIFIED INGESTION
+               |
+       +-------+-------+
+       |       |       |
+       v       v       v
+      BM25   Vectors   KG
+     SQLite  Qdrant  NetworkX
+       |       |       |
+       +-------+-------+
+               |
+               v
+       AGENTIC ORCHESTRATOR
+               |
+       +-------+-------+
+       |       |       |
+       v       v       v
+     Search  Traverse  Expand
+       |       |       |
+       +-------+-------+
+               |
+               v
+        EVIDENCE VALIDATION
+               |
+               v
+          LLM ANSWERS
+
+
