@@ -1,0 +1,63 @@
+```text
+        DOCUMENT SOURCES
+   MD | PDF | DOCX | HTML | Code
+               |
+               v
+       INGESTION ENGINE
+   Parsing | Metadata | Chunking
+   Structure | Incremental Updates
+               |
+               v
+       INDEXING ENGINE
+          /         \
+         v           v
+    BM25 Search   Vector Search
+    (SQLite)      (Qdrant)
+         \           /
+          v         v
+        HYBRID RETRIEVAL
+         RRF + Reranking
+               |
+               v
+       QUERY COMPLEXITY ROUTER
+          /           \
+         v             v
+   Simple Query    Complex Query
+         |             |
+         v             v
+   Direct RAG      AGENTIC RAG
+                   Search Again
+                   Follow References
+                   Expand Context
+                   Verify Evidence
+          \           /
+           v         v
+         LLM ANSWER ENGINE
+       Citations | Grounding
+       Evidence Verification
+               |
+               v
+           USER/API
+```
+
+Technology stack:
+
+* Ingestion: Python + Docling + Markdown parser
+
+* Repository intelligence: RepoKnow
+
+* Document retrieval: RAG Hub MCP
+
+* Keyword search: SQLite FTS5
+
+* Vector search: Qdrant
+
+* Ranking: RRF + BGE Reranker
+
+* Orchestration: Python
+
+* Interface: MCP + FastAPI
+
+* Storage: SQLite + local files
+
+Core principle: Traditional RAG for simple queries, Agentic RAG for complex queries. One unified retrieval engine underneath.
